@@ -13,7 +13,7 @@
 # limitations under the License.
 
 '''
-This script polls usefull github data from github
+This script polls useful github data from github
 Author: Emre Berge Ergenekon, Petter Eriksson
 '''
 

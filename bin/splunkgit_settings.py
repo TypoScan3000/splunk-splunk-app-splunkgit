@@ -16,7 +16,7 @@ import splunk.clilib.cli_common
 import re
 
 '''
-Functions for retriveing settigs from splunkgit conf file.
+Functions for retrieving settings from splunkgit conf file.
 Author: Emre Berge Ergenekon, Petter Eriksson
 '''
 SPLUNKGIT_GIT_SETTINGS = splunk.clilib.cli_common.getConfStanza('splunkgit','git')
